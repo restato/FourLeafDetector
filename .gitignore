@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.Python
+
+# macOS
+.DS_Store
+
+# Large files
+*.zip
+*.pt
+*.mlpackage
+
+# Training outputs (large model weights)
+runs/
+
+# Logs
+*.log
+training*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Dataset (keep structure, ignore large files)
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+
+# Jupyter
+.ipynb_checkpoints/

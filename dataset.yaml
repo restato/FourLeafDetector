@@ -1,0 +1,16 @@
+# Four-Leaf Clover Detection Dataset
+# YOLOv8 format
+
+path: /Users/direcision/Workspace/ww/YOLO/data
+train: train/images
+val: valid/images
+test: test/images
+
+# Classes
+names:
+  0: four_leaf_clover
+
+# Dataset info
+# Train: 1062 images (768 with clover-4 annotations)
+# Valid: 131 images (95 with clover-4 annotations)
+# Test: 1 image (no clover-4)
